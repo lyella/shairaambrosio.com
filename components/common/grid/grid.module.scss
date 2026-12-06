@@ -9,6 +9,16 @@
   width: 100%;
   max-width: 50rem;
 
+  // The GitHub tile (8th child) lands beside the second project tile, which
+  // spans two rows. Span the same rows and stretch to fill them (height: auto
+  // overrides the square's height: 0), so both tiles' bottom edges line up;
+  // otherwise the project tile overshoots by one row gap into the empty second
+  // row. The padding-bottom square is kept as the tile's intrinsic row size.
+  & > :nth-child(8) {
+    grid-row: span 2;
+    height: auto;
+  }
+
   @include mixins.mediaquery("lg") {
     grid-template-columns: repeat(4, 1fr);
     margin-top: 2rem;
@@ -36,6 +46,10 @@
 
     & > :nth-child(8) {
       order: 8;
+      // Undo the small-screen row span: in the 4-column layout the tile is a
+      // plain square again.
+      grid-row: auto;
+      height: 0;
     }
 
     & > :nth-child(9) {
