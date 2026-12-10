@@ -8,28 +8,13 @@
   background-color: var(--yellow-100);
   padding: 2rem;
   width: 100%;
+  max-height: 400px;
   color: black;
-  // Clip the banner to the tile's rounded top corners.
-  overflow: hidden;
 
   @include mixins.mediaquery("lg-max") {
     grid-column: span 2;
     padding: 1rem;
-  }
-}
-
-.banner {
-  // Bleed to the tile's top edge, above the padding.
-  margin: -2rem -2rem 0;
-
-  img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-
-  @include mixins.mediaquery("lg-max") {
-    margin: -1rem -1rem 0;
+    max-height: none;
   }
 }
 
