@@ -35,7 +35,7 @@ export const Info = memo<InfoProps>(({ resource }) => {
         </motion.p>
       </div>
 
-      {resource.type === "project" ? (
+      {resource.type === "project" && resource.repoUrl ? (
         <motion.div className={styles.github} animate={{ x: [100, 0], opacity: [0, 1] }}>
           <GitHubButton
             href={resource.repoUrl}
