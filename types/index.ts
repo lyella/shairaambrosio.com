@@ -66,7 +66,11 @@ export type Project = {
   timeToRead: number;
   publishedAt: string;
   isPublished: boolean;
-  repoUrl: string;
+  /**
+   * GitHub repository, shown as Star/Fork buttons on the project page.
+   * Client work is not open source, so this is omitted for those projects.
+   */
+  repoUrl?: string;
   stack: string[];
   image: string;
   /**
