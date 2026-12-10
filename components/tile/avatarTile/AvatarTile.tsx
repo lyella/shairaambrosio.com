@@ -8,6 +8,12 @@ import styles from "./avatarTile.module.scss";
 export const AvatarTile = () => {
   return (
     <div className={styles.tile}>
+      {/* Edge-to-edge banner on the name plate, same full-width header image the
+          project pages show (workyou-lp, trackajob). The tile clips it to its
+          rounded top corners via overflow: hidden. */}
+      <div className={styles.banner}>
+        <Image src="/img/banner.png" alt="" width={1050} height={600} priority sizes="(max-width: 900px) 100vw, 25vw" />
+      </div>
       <div className={styles.avatar}>
         <Image
           src="/img/avatars/shai.png"
