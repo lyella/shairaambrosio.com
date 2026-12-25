@@ -77,6 +77,22 @@
         }
       }
     }
+
+    .stack {
+      @include mixins.flex(flex-start);
+      flex-wrap: wrap;
+      gap: 0.8rem 1rem;
+      margin: -2.5rem 0 0;
+      color: var(--text-primary);
+
+      .tech {
+        border: 0.5px solid var(--white-200);
+        border-radius: 2rem;
+        background-color: var(--white-100);
+        padding: 0.4rem 1.4rem;
+        font-size: 1.6rem;
+      }
+    }
   }
 
   .date,
