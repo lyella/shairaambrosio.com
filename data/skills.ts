@@ -25,6 +25,12 @@ export const allSkills = [
   // { name: "Docker", slug: "docker", color: "#0db7ed", link: "https://www.docker.com" },
   { name: "Git", slug: "git", color: "#f1502f", link: "https://git-scm.com" },
   { name: "WordPress", slug: "wordpress", color: "#21759B", link: "https://wordpress.org" },
+  {
+    name: "Custom Post Types",
+    slug: "cpt",
+    color: "#21759B",
+    link: "https://developer.wordpress.org/plugins/post-types/",
+  },
   { name: "Webflow", slug: "webflow", color: "#4353FF", link: "https://webflow.com/" },
   { name: "Shopify", slug: "shopify", color: "#90b944", link: "https://shopify.com/" },
   { name: "Jest", slug: "jest", color: "#C63D14", link: "https://jestjs.io" },
