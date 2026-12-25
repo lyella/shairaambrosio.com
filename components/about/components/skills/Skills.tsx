@@ -14,6 +14,7 @@ import MongodbIcon from "public/svg/techs/mongodb.svg";
 import PhpIcon from "public/svg/techs/php.svg";
 import GitIcon from "public/svg/techs/git.svg";
 import WordpressIcon from "public/svg/techs/wordpress.svg";
+import CptIcon from "public/svg/techs/cpt.svg";
 import WebflowIcon from "public/svg/techs/webflow.svg";
 import ShopifyIcon from "public/svg/techs/shopify.svg";
 import JestIcon from "public/svg/techs/jest.svg";
@@ -45,6 +46,7 @@ const icons: Record<string, React.ComponentType> = {
   php: PhpIcon,
   git: GitIcon,
   wordpress: WordpressIcon,
+  cpt: CptIcon,
   webflow: WebflowIcon,
   shopify: ShopifyIcon,
   jest: JestIcon,
