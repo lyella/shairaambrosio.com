@@ -142,6 +142,16 @@ export const Mdx = memo<MdxProps>(({ resource, content }) => {
             </div>
           )}
 
+          {resource.type === "project" && resource.stack && resource.stack.length > 0 ? (
+            <motion.div className={styles.stack} layoutId={`stack-container-${resource.slug}`}>
+              {resource.stack.map((tech) => (
+                <div className={styles.tech} key={tech}>
+                  {tech}
+                </div>
+              ))}
+            </motion.div>
+          ) : null}
+
           <div className="content" ref={contentElRef}>
             <MDXRemote {...content} components={customMdxComponents} />
           </div>
